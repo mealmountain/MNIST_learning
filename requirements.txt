@@ -1,0 +1,19 @@
+# Core
+numpy
+scipy
+pandas
+
+# ML
+scikit-learn
+
+# Deep learning (choose one or both later)
+# torch
+# torchvision
+# tensorflow
+
+# Visualization
+matplotlib
+seaborn
+
+# Notebooks
+jupyter
